@@ -2,3 +2,4 @@ HW_2_nvidia_triton_onnx/hw2_venv
 .vscode
 *.onnx*
 *__pycache__
+*.faiss
